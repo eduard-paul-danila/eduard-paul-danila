@@ -33,7 +33,8 @@ I build backend systems that move real money and real events: microservices and 
 
 | Project | What it shows |
 |---|---|
-| [**payment-webhooks**](https://github.com/eduard-paul-danila/payment-webhooks) | Idempotent payment webhooks in NestJS on Fastify: HMAC verification, one adapter per provider, forward-only state machine, transactional outbox with backoff and dead letters. 29 tests |
+| [**payment-ops-agent**](https://github.com/eduard-paul-danila/payment-ops-agent) | An LLM agent for payment support: tools exposed through an **MCP** server, OpenAI tool calling, **human approval in code** before any state change, step and cost limits, tests with a fake model and evals with the real one |
+| [**payment-webhooks**](https://github.com/eduard-paul-danila/payment-webhooks) | Idempotent payment webhooks in NestJS on Fastify: HMAC verification, one adapter per provider, forward-only state machine, transactional outbox with backoff and dead letters, plus an ops API for support tooling. 34 tests |
 | [**equipment-monitor**](https://github.com/eduard-paul-danila/equipment-monitor) | The same app built twice, in **Angular** (signals, zoneless, `httpResource`) and **Next.js** (Server Components, Server Actions), on one NestJS API with live readings over Server-Sent Events |
 | [**SOLID**](https://github.com/eduard-paul-danila/SOLID) | All five SOLID principles as runnable bad → good pairs in JavaScript, with tests |
 | [**kepler**](https://github.com/eduard-paul-danila/kepler) | Streaming ~9,600 NASA exoplanet records with `stream/promises` pipelines to find habitable planets |
