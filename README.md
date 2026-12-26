@@ -2,13 +2,12 @@
 
 **Senior Node.js / Full-Stack Engineer** · 9+ years · Iași, Romania · open to remote roles
 
-I build backend systems that move real money and real events: microservices and event-driven pipelines in **Node.js and TypeScript**, integrations with payment and game providers, and the React / Next.js apps on top of them.
+I build backends in **Node.js, TypeScript and NestJS**, especially for payments and event-driven systems, and the React and Next.js apps on top of them.
 
-- 🎰 **5 years on a real-money iGaming platform** (Skywind): NestJS services, Kafka and NATS messaging, 5+ payment-provider integrations with idempotent callbacks, PostgreSQL tuning, Prometheus / Grafana observability
-- ☁️ **Event-driven serverless pipeline on AWS** (Cognizant Softvision) for a US mortgage lender: EventBridge, SQS, Lambda, idempotent consumers, retries and dead-letter queues
-- 🏨 **Hotel-booking APIs** in PHP / Laravel at a B2B travel company (WebBeds): availability and booking, Redis caching, two brands on one codebase
-- 🤖 **RankPilot AI** (my own product, in beta, [try the demo](https://rankpilot.eduarddanila.dev)): a Next.js dashboard, a NestJS API and a WordPress plugin in PHP, with an OpenAI layer that flags invented facts and changes nothing without approval
-- 🛠️ I use **Claude Code** every day and like well-tested, boring-in-a-good-way code
+- **Skywind**, 5 years: services for a real-money gaming platform, with Kafka and NATS, and 5+ payment-provider integrations
+- **Cognizant Softvision**, for a US mortgage lender: an AWS pipeline (EventBridge, SQS, Lambda) that replaced old batch jobs
+- **WebBeds**: hotel booking APIs in PHP and Laravel, two brands on one codebase
+- **RankPilot AI**, my own product, in beta: AI suggestions for online stores, with invented numbers flagged and nothing changed without approval. [Try the demo](https://rankpilot.eduarddanila.dev)
 
 #### Tech I work with
 
