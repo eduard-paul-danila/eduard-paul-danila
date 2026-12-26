@@ -33,6 +33,7 @@ I build backend systems that move real money and real events: microservices and 
 
 | Project | What it shows |
 |---|---|
+| [**live-orders-kafka**](https://github.com/eduard-paul-danila/live-orders-kafka) | Orders moving live through three NestJS services over **Kafka**, on a Next.js board. Crash a service from the page and no order is lost: transactional outbox, deduplicated consumers and end-to-end crash tests |
 | [**payment-ops-agent**](https://github.com/eduard-paul-danila/payment-ops-agent) | An LLM agent for payment support: tools exposed through an **MCP** server, OpenAI tool calling, **human approval in code** before any state change, step and cost limits, tests with a fake model and evals with the real one |
 | [**payment-webhooks**](https://github.com/eduard-paul-danila/payment-webhooks) | Idempotent payment webhooks in NestJS on Fastify: HMAC verification, one adapter per provider, forward-only state machine, transactional outbox with backoff and dead letters, plus an ops API for support tooling. 34 tests |
 | [**equipment-monitor**](https://github.com/eduard-paul-danila/equipment-monitor) | The same app built twice, in **Angular** (signals, zoneless, `httpResource`) and **Next.js** (Server Components, Server Actions), on one NestJS API with live readings over Server-Sent Events |
