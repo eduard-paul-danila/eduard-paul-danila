@@ -6,8 +6,8 @@ I build backend systems that move real money and real events: microservices and 
 
 - 🎰 **5 years on a real-money iGaming platform** (Skywind): NestJS services, Kafka and NATS messaging, 5+ payment-provider integrations with idempotent callbacks, PostgreSQL tuning, Prometheus / Grafana observability
 - ☁️ **Event-driven serverless pipeline on AWS** (Cognizant Softvision) for a US mortgage lender: EventBridge, SQS, Lambda, idempotent consumers, retries and dead-letter queues
-- 🏨 **Hotel-booking APIs** at a B2B travel company (WebBeds): availability and booking, caching, multi-tenant platforms
-- 🤖 **RankPilot AI** (my own product, in beta): an LLM layer on the OpenAI API with schema-enforced structured outputs, guardrails against hallucinated content and cost controls
+- 🏨 **Hotel-booking APIs** in PHP / Laravel at a B2B travel company (WebBeds): availability and booking, Redis caching, two brands on one codebase
+- 🤖 **RankPilot AI** (my own product, in beta, [try the demo](https://rankpilot.eduarddanila.dev)): a Next.js dashboard, a NestJS API and a WordPress plugin in PHP, with an OpenAI layer that flags invented facts and changes nothing without approval
 - 🛠️ I use **Claude Code** every day and like well-tested, boring-in-a-good-way code
 
 #### Tech I work with
@@ -36,6 +36,7 @@ Live demos and the decisions behind them: **[eduarddanila.dev](https://eduarddan
 | Project | What it shows |
 |---|---|
 | [**live-orders-kafka**](https://github.com/eduard-paul-danila/live-orders-kafka) | Orders moving live through three NestJS services over **Kafka**, on a Next.js board. Crash a service from the page and no order is lost: transactional outbox, deduplicated consumers and end-to-end crash tests |
+| [**RankPilot AI**](https://eduarddanila.dev/work/rankpilot) · [demo](https://rankpilot.eduarddanila.dev) | My own SaaS for WooCommerce stores: rule-based audits, AI suggestions checked against the product data, conflict-safe writes and rollback. 157 integration tests. Commercial, so the **code is private** |
 | [**payment-ops-agent**](https://github.com/eduard-paul-danila/payment-ops-agent) | An LLM agent for payment support: tools exposed through an **MCP** server, OpenAI tool calling, **human approval in code** before any state change, step and cost limits, tests with a fake model and evals with the real one |
 | [**payment-webhooks**](https://github.com/eduard-paul-danila/payment-webhooks) | Idempotent payment webhooks in NestJS on Fastify: HMAC verification, one adapter per provider, forward-only state machine, transactional outbox with backoff and dead letters, plus an ops API for support tooling. 40 tests |
 | [**equipment-monitor**](https://github.com/eduard-paul-danila/equipment-monitor) | The same app built twice, in **Angular** (signals, zoneless, `httpResource`) and **Next.js** (Server Components, Server Actions), on one NestJS API with live readings over Server-Sent Events |
